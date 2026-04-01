@@ -1,0 +1,19 @@
+{
+  "name": "testing-assignment",
+  "version": "1.0.0",
+  "description": "E2E and API testing project for saucedemo.com and reqres.in",
+  "scripts": {
+    "test:e2e": "playwright test tests/e2e",
+    "test:api": "playwright test tests/api",
+    "test:all": "playwright test",
+    "test:ui": "playwright test --ui",
+    "test:report": "playwright show-report"
+  },
+  "keywords": ["testing", "playwright", "e2e", "api"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.40.0",
+    "@types/node": "^20.10.0"
+  }
+}
